@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudLaunch | AWS Mini Project</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #101827, #183b56);
+    color: #f7fafc; min-height: 100vh; display: grid; place-items: center;
+    padding: 28px;
+  }
+  main {
+    width: min(760px, 100%); background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.18); border-radius: 22px;
+    padding: clamp(28px, 6vw, 54px); box-shadow: 0 24px 70px rgba(0,0,0,.25);
+  }
+  .tag { color: #ffbf69; text-transform: uppercase; letter-spacing: 2px; font-size: 12px; font-weight: bold; }
+  h1 { font-size: clamp(36px, 7vw, 58px); line-height: 1.05; margin: 16px 0; }
+  p { color: #d6e2ee; font-size: 17px; line-height: 1.7; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(170px,1fr)); gap: 14px; margin: 30px 0; }
+  .card { padding: 18px; border-radius: 14px; background: rgba(255,255,255,.09); }
+  .card strong { display:block; color:#ffbf69; margin-bottom:8px; }
+  .footer { border-top: 1px solid rgba(255,255,255,.18); padding-top: 20px; font-size: 13px; color:#b8c9d9; }
+</style>
+</head>
+<body>
+<main>
+  <div class="tag">AWS Mini Project · Cloud Computing</div>
+  <h1>My first website on AWS S3.</h1>
+  <p>
+    This static website is hosted using Amazon Simple Storage Service (Amazon S3).
+    It demonstrates cloud-based object storage, static website hosting, and controlled
+    public read access to website content.
+  </p>
+  <section class="grid">
+    <div class="card"><strong>Storage</strong>Amazon S3 bucket stores the website files.</div>
+    <div class="card"><strong>Hosting</strong>Static website hosting serves the index page.</div>
+    <div class="card"><strong>Access</strong>Bucket policy grants read-only access to site objects.</div>
+  </section>
+  <p><strong>Project flow:</strong> Browser → S3 Website Endpoint → index.html</p>
+  <div class="footer">Built as a beginner AWS cloud deployment practical.</div>
+</main>
+</body>
+</html>
